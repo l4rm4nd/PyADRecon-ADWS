@@ -1,3 +1,10 @@
+## [0.6.0](https://github.com/l4rm4nd/PyADRecon-ADWS/compare/v0.5.7...v0.6.0) (2026-12-03)
+
+
+### Features
+
+* AD CS template Enabled status, protected group membership, adminCount report, offline dashboard ([dca67c2](https://github.com/l4rm4nd/PyADRecon-ADWS/commit/dca67c238e189ef429a0824679749fd409d746bf)), closes [l4rm4nd/PyADRecon#9](https://github.com/l4rm4nd/PyADRecon/issues/9)
+
 ## [0.5.7](https://github.com/l4rm4nd/PyADRecon-ADWS/compare/v0.5.6...v0.5.7) (2026-07-10)
 
 
@@ -25,11 +32,4 @@
 ### Bug Fixes
 
 * bump impacket ([1f83217](https://github.com/l4rm4nd/PyADRecon-ADWS/commit/1f83217ac10f61969349b1693e045d8b82388f17))
-
-## [0.5.3](https://github.com/l4rm4nd/PyADRecon-ADWS/compare/v0.5.2...v0.5.3) (2026-02-22)
-
-
-### Bug Fixes
-
-* add EOL systemd detection ([254e0f1](https://github.com/l4rm4nd/PyADRecon-ADWS/commit/254e0f18851a7c015cb9818c1e18301b65e6ca62))
 
