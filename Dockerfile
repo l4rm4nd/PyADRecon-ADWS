@@ -59,6 +59,7 @@ COPY --from=builder /install /usr/local
 # Copy application
 COPY pyadrecon_adws.py /app/
 COPY dashboard_generator.py /app/
+COPY dashboard_assets /app/dashboard_assets
 COPY helpers/ /app/helpers/
 
 WORKDIR /app

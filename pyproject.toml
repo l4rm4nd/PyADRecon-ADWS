@@ -34,8 +34,11 @@ pyadrecon_adws = "pyadrecon_adws:main"
 [tool.setuptools]
 py-modules = ["pyadrecon_adws", "dashboard_generator"]
 
+[tool.setuptools.package-data]
+dashboard_assets = ["*.js", "*.css", "*.txt"]
+
 [tool.setuptools.packages.find]
-include = ["helpers*"]
+include = ["helpers*", "dashboard_assets*"]
 
 # Version comes from Git tags like v0.11.0. CI will build from the tag ref.
 [tool.setuptools_scm]

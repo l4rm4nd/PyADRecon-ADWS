@@ -263,6 +263,7 @@ class ADWSConnection:
             if 'distinguishedName' not in attributes:
                 attributes = attributes + ['distinguishedName']
         
+        self.last_error = None
         try:
             # Use pull to get all results
             pull_result = self._adws_client.pull(
@@ -283,6 +284,7 @@ class ADWSConnection:
                     self.entries.append(entry)
         except Exception as e:
             logger.error(f"ADWS search failed: {e}")
+            self.last_error = e
             self.entries = []
     
     class ExtendStandard:
