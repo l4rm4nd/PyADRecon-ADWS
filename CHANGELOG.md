@@ -1,3 +1,10 @@
+## [0.7.0](https://github.com/l4rm4nd/PyADRecon-ADWS/compare/v0.6.0...v0.7.0) (2026-12-04)
+
+
+### Features
+
+* report Pre2K computers and current protected group membership, show both in dashboard ([a36f89c](https://github.com/l4rm4nd/PyADRecon-ADWS/commit/a36f89c4240d022e95feb26fcf65a854e9d48ca7)), closes [l4rm4nd/PyADRecon#10](https://github.com/l4rm4nd/PyADRecon/issues/10)
+
 ## [0.6.0](https://github.com/l4rm4nd/PyADRecon-ADWS/compare/v0.5.7...v0.6.0) (2026-12-03)
 
 
@@ -25,11 +32,4 @@
 ### Bug Fixes
 
 * improve dashboard generator ([a3b4f3f](https://github.com/l4rm4nd/PyADRecon-ADWS/commit/a3b4f3f02e10ddc8c96efc8233d359d54e684708))
-
-## [0.5.4](https://github.com/l4rm4nd/PyADRecon-ADWS/compare/v0.5.3...v0.5.4) (2026-06-30)
-
-
-### Bug Fixes
-
-* bump impacket ([1f83217](https://github.com/l4rm4nd/PyADRecon-ADWS/commit/1f83217ac10f61969349b1693e045d8b82388f17))
 
